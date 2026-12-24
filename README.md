@@ -5,4 +5,4 @@ Pages publiques de l'application Paname Minute, publiées par GitHub Pages.
 - `index.html` : politique de confidentialité (français, anglais, espagnol)
 - `support.html` : assistance
 
-Contact : support@motivwall.app
+Contact : interlinesconseils@gmail.com
